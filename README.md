@@ -1,0 +1,186 @@
+# UniSaaS.UniCORE.GVB
+
+**SaaS-deployment-shape substrate-services layer of UniSaaS.UniCORE.**
+Public surface. Documentation today; source code on certification.
+
+> `UniSaaS.UniCORE.GVB` is the SaaS-deployment-shape sister of [`UniCORE.GVB`](https://github.com/bryanunitek/UniCORE.GVB). Same substrate-services scope, same Cross-Platform API, same governance, same gift, same CC BY 4.0, same irrevocability — different deployment topology.
+
+Author: **Bryan Fred, Unitek Systems Limited, Bedford, United Kingdom.**
+Licence: **CC BY 4.0** — given, not sold, irrevocable.
+First published: **June 2026.**
+
+---
+
+## What this repository is
+
+`bryanunitek/UniSaaS.UniCORE.GVB` is the **canonical public home** of the SaaS-shape substrate-services layer.
+
+The Linux/Windows substrate that a SaaS Vertical CORE stands on, in hosted topology:
+
+- mail (incl. mail filtering and DKIM/DMARC/SPF security)
+- file transfer (Filedrop / WebDisk / FTP)
+- DNS (zones and record sets)
+- federation (SAML)
+- tenancy (multi-tenant resolution, signing-key separation, quotas)
+- topology (multi-region, IP pool management, inter-node federation)
+- Outlook integration / calendar / contacts
+- server profiles, node operations, bandwidth and storage reporting
+- jurisdictional posture (per-tenant region pinning)
+- the **native UniCORE.GVB.SiteBuilder** site-and-content engine (~40 site-builder primitives, plugin and theme registries, editor surface)
+- and the SaaS-deployment-shape additions on top of all the above:
+  - **Multi-tenant routing** — tenant-by-email resolution
+  - **Signing-key separation** — per-tenant cryptographic isolation
+  - **Hosted operational shape** — multi-tenant capacity, lifecycle management
+
+It does NOT carry the Vertical CORE Business Objects. Those live in each Vertical CORE repository (Law BOs in `UniCORE.Law-Claw`, future Accounting BOs in `UniCORE.Accounting-Claw`, etc.). UniSaaS.UniCORE.GVB carries the **substrate-services layer only**, in SaaS-deployment shape.
+
+---
+
+## Layered CORE position
+
+```
+Level 12  Solution Review (certification gate)
+Level  3  Vertical CORE — Business Objects per industry, in SaaS shape
+Level  2  IMPLEMENTATION REFERENCE — UniCORE / UniSaaS.UniCORE
+                                      (deployment-shape pair)
+Level  1  REFERENCE ARCHITECTURE — UniCORE-AI
+Level  0  FOUNDATION — TrueAI (Nine Invariants)
+          Programme — UniVERSE
+```
+
+**UniSaaS.UniCORE.GVB sits below UniSaaS.UniCORE** as the SaaS-shape substrate-services layer. It is the SaaS-deployment-shape sister of `UniCORE.GVB`.
+
+---
+
+## Deployment-shape pair (with UniCORE.GVB)
+
+| Aspect | `UniCORE.GVB` (on-prem) | `UniSaaS.UniCORE.GVB` (SaaS) |
+|---|---|---|
+| Deployment topology | Customer's infrastructure | Hosted operator OR Private SaaS on customer's own kit |
+| Tenancy model | Single-tenant (per deployment) | Multi-tenant routing |
+| Signing keys | Per-deployment | Per-tenant separation |
+| Operator | Customer | SaaS operator (e.g. Unitek Systems USA Inc) OR customer themselves (Private SaaS) |
+| Operational responsibility | Customer | SaaS operator OR customer (Private SaaS) |
+| Substrate-services scope | Same | Same |
+| Cross-Platform API | Same | Same |
+| Governance | Same Foundation invariants | Same Foundation invariants |
+| Evidence trail / attestation | Same shape | Same shape |
+| Licence | CC BY 4.0, irrevocable | CC BY 4.0, irrevocable |
+
+**One substrate, three operator positions.** The same UniSaaS.UniCORE.GVB code can run as:
+
+1. **Hosted SaaS** — operated by Unitek Systems USA Inc (the GVB PROD-tier operator entity from Phase II onward) or any other operator.
+2. **Private SaaS** — a global entity runs the SaaS stack on **their own hardware, their own data centre, their own cloud account**. The customer holds operational responsibility. Useful when the entity is large enough to not want shared hosting but still wants the SaaS deployment shape.
+3. **Self-hosted** — any third party stands up the stack under CC BY 4.0.
+
+The gift surface is uniform across all three positions.
+
+---
+
+## Two-substrate parity at the customer-account-and-content layer
+
+Inherited from the on-prem-shape sister: UniSaaS.UniCORE.GVB ships as one codebase that runs on either a Linux substrate or a Windows substrate. The two branches are co-equal at the control-surface layer; they differ only at the third-party-integration layer.
+
+For the canonical statement of the parity shape, see [`UniCORE.GVB/README.md`](https://github.com/bryanunitek/UniCORE.GVB/blob/main/README.md) — the SaaS-shape inherits the parity unchanged.
+
+---
+
+## Multi-provider persistence
+
+The substrate-services data stores are provider-agnostic at compile time, with the runtime backend selected per deployment. Provider parity targets follow the on-prem-shape sister; the SaaS deployment topology does not change the persistence-provider list.
+
+---
+
+## Status today: docs only, no source
+
+This repository carries the public canonical identity of UniSaaS.UniCORE.GVB. **Source code is not yet here.** It arrives at certification — see [`ROADMAP.md`](ROADMAP.md).
+
+The implementation work is being done in the private working repository `bryanunitek/UniSaaS.UniCORE.GVB-Claw`, paired with `bryanunitek/UniCORE.GVB-Claw` (one shared substrate codebase with SaaS-deployment-shape deltas isolated).
+
+---
+
+## Certification trigger
+
+> The first SaaS Vertical CORE built on UniSaaS.UniCORE is **certified Powered by UniCORE AI / built on the TrueAI Foundation**.
+
+When that certification is recorded:
+
+- The SaaS-shape industry-agnostic substrate-services source code is published in this repository under CC BY 4.0.
+- The SaaS-shape industry-classified releases (`UniSaaS.UniCORE.GVB.Law`, `UniSaaS.UniCORE.GVB.Accounting`, `UniSaaS.UniCORE.GVB.Banking`, `UniSaaS.UniCORE.GVB.Healthcare`, `UniSaaS.UniCORE.GVB.Government`, `UniSaaS.UniCORE.GVB.Space-Industry`, etc.) are created.
+
+The badge is the gate. See [`STATEMENT-ON-CLAIMS.md`](STATEMENT-ON-CLAIMS.md) and [`ROADMAP.md`](ROADMAP.md).
+
+---
+
+## SaaS-shape industry classifications — open list
+
+The list mirrors the on-prem-shape sister and is **open**:
+
+- `UniSaaS.UniCORE.GVB.Law`
+- `UniSaaS.UniCORE.GVB.Accounting`
+- `UniSaaS.UniCORE.GVB.Banking`
+- `UniSaaS.UniCORE.GVB.Healthcare`
+- `UniSaaS.UniCORE.GVB.Government`
+- `UniSaaS.UniCORE.GVB.Space-Industry`
+
+**Military is intentionally absent.** The deployment shape (on-prem vs SaaS) does not change the Positioning Principle. See [`STATEMENT-ON-CLAIMS.md`](STATEMENT-ON-CLAIMS.md).
+
+---
+
+## Positioning Principle
+
+> **Harmony, Peace, Space Exploration, for Humanity.**
+
+This is a programme-level commitment, recorded identically across the canonical material. It is the structural reason `UniSaaS.UniCORE.GVB.Military` is and will remain unauthorised regardless of who proposes it.
+
+---
+
+## How Unitek Systems USA Inc relates to this gift
+
+When Unitek Systems USA Inc operates hosted SaaS services on top of UniSaaS.UniCORE.GVB (the GVB PROD-tier operator role from Phase II onward), it does so as **one consumer of the gift among many**, under the same CC BY 4.0 licence as anyone else.
+
+A global entity choosing the Private SaaS position keeps operational responsibility in their own hands. Both positions are valid under the gift.
+
+---
+
+## Related repositories
+
+**Foundation triad (gift, public, CC BY 4.0):**
+- [`UniVERSE`](https://github.com/bryanunitek/UniVERSE) — programme
+- [`TrueAI`](https://github.com/bryanunitek/TrueAI) — Foundation (Nine Invariants)
+- [`UniCORE-AI`](https://github.com/bryanunitek/UniCORE-AI) — reference architecture (12 Levels)
+
+**Implementation reference (deployment-shape pair):**
+- [`UniCORE`](https://github.com/bryanunitek/UniCORE) — on-prem-shape
+- [`UniSaaS.UniCORE`](https://github.com/bryanunitek/UniSaaS.UniCORE) — SaaS-shape (parent of this repo)
+
+**Substrate-services layer (deployment-shape pair):**
+- [`UniCORE.GVB`](https://github.com/bryanunitek/UniCORE.GVB) — on-prem-shape (sister of this repo)
+- `UniSaaS.UniCORE.GVB` — SaaS-shape (this repo)
+
+---
+
+## Files
+
+- [`README.md`](README.md) — this file
+- [`LICENSE.md`](LICENSE.md) — CC BY 4.0 / gift licence
+- [`LICENSE_EXAMPLES.md`](LICENSE_EXAMPLES.md) — plain-English worked scenarios
+- [`AGENTS.md`](AGENTS.md) — repo working rules
+- [`AI-AUTHORSHIP.md`](AI-AUTHORSHIP.md) — AI-assistance disclosure
+- [`ROADMAP.md`](ROADMAP.md) — what arrives at certification, when, why
+- [`STATEMENT-ON-CLAIMS.md`](STATEMENT-ON-CLAIMS.md) — names, marks, claims rules
+- [`BRAND-AND-TRADEMARK-USE-POLICY.md`](BRAND-AND-TRADEMARK-USE-POLICY.md) — names + marks cross-reference
+- [`IRREVOCABLE-LICENCE-DECLARATION.md`](IRREVOCABLE-LICENCE-DECLARATION.md) — irrevocability cross-reference
+- [`DISCUSSIONS.md`](DISCUSSIONS.md) — Discussions tab purpose
+- [`SUCCESSION.md`](SUCCESSION.md) — stewardship cross-reference
+
+---
+
+## Contact
+
+- **Public discussion:** [GitHub Discussions](https://github.com/bryanunitek/UniSaaS.UniCORE.GVB/discussions)
+- **Private contact / connection request:** [LinkedIn](https://www.linkedin.com/in/bryan-fred-02209753/)
+
+---
+
+*Author: Bryan Fred, Unitek Systems Limited, Bedford, United Kingdom. Public. Given, not sold. Irrevocable.*
