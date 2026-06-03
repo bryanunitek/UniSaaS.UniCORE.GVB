@@ -91,6 +91,14 @@ The substrate-services data stores are provider-agnostic at compile time, with t
 
 ---
 
+## NVarchar Data Mode — Open, Scrambled, Encrypted
+
+All NVARCHAR (string) data across the UniSaaS.UniCORE.GVB substrate is governed by a three-mode architecture. Default posture: **Scrambled** — all string fields arrive Scrambled unless explicitly resolved otherwise by a policy chain (Workload → Tenant → Product → Default). Open mode is used where scrambling is operationally inappropriate (e.g. full-text search indexes). Encrypted mode is reserved (future feature; customer holds the decryption key per sovereignty principle). The enum, resolver, and policy store live at `UniCORE.GVB.Common` so that every Vertical CORE inherits the data-mode posture without re-implementing it.
+
+The deployment shape (on-prem vs SaaS) does not change the data-mode architecture. Both inherit from the same substrate.
+
+---
+
 ## Status today: docs only, no source
 
 This repository carries the public canonical identity of UniSaaS.UniCORE.GVB. **Source code is not yet here.** It arrives at certification — see [`ROADMAP.md`](ROADMAP.md).
