@@ -99,6 +99,30 @@ The deployment shape (on-prem vs SaaS) does not change the data-mode architectur
 
 ---
 
+## Platforms and UI Surfaces
+
+UniSaaS.UniCORE.GVB runs on **Windows, Linux, macOS, iOS, and Android**.
+
+Three primary UI surfaces deliver the full platform reach:
+
+| Surface | Technology | Platforms | Role |
+|---|---|---|---|
+| **DevExpress Blazor Server** | .NET 10 + XAF + XPO | Windows, Linux, macOS (via browser) | Primary web UI — the main operational surface |
+| **.NET MAUI** | .NET 10 | Windows, macOS, iOS, Android | Native mobile + desktop |
+| **Avalonia** | .NET 10 | Windows, Linux, macOS | Cross-platform native desktop |
+
+Additional optional surface:
+
+| Surface | Technology | Platforms | Role |
+|---|---|---|---|
+| **WinForms (*.Win)** | .NET 10 + DevExpress | Windows only | Optional power-user desktop surface (ships alongside Blazor) |
+
+The Blazor Server surface is the governance-primary UI — all administrative, operational, and substrate-services workflows are available through it. MAUI and Avalonia extend reach to native mobile and native Linux desktop respectively. WinForms remains as an optional Windows-only surface for power users who prefer a native Windows experience alongside Blazor.
+
+All four surfaces share the same substrate-services layer, the same 12-Level Governance Model, and the same Foundation invariants. The UI surface is a delivery choice; governance is invariant across all of them. The deployment shape (SaaS vs on-prem) does not change the available surfaces — UniSaaS.UniCORE.GVB offers the same platform reach as UniCORE.GVB.
+
+---
+
 ## Status today: docs only, no source
 
 This repository carries the public canonical identity of UniSaaS.UniCORE.GVB. **Source code is not yet here.** It arrives at certification — see [`ROADMAP.md`](ROADMAP.md).
