@@ -12,10 +12,17 @@ Status: Public. Given, not sold. Irrevocable. CC BY 4.0.
 
 Institutional AI fails the moment the same input produces a different output. Different vendors give different answers. The same vendor gives different answers in different sessions. Even the same session can drift. Acceptable for a recipe or a bedtime story. Structurally unsafe for a credit decision, a clinical triage, a tax classification, a privilege ruling, or any outcome that touches money, freedom, health, or rights.
 
-UniSaaS.UniCORE.GVB is the SaaS-deployment-shape substrate-services layer of the answer. **No AI architecture today can guarantee 100% consistency** — probabilistic language models sit at the application boundary; their training is vendor-controlled and changes over time. What UniSaaS.UniCORE.GVB makes is consistency **as close to absolute as the constraints UniSaaS.UniCORE.GVB controls allow**, and **names, bounds, and audits the residual** that lies outside that control. The two-layer architecture is:
+UniSaaS.UniCORE.GVB is the SaaS-deployment-shape substrate-services layer of the answer. **No AI architecture today can guarantee 100% consistency** — probabilistic language models sit at the application boundary; their training is vendor-controlled and changes over time. What UniSaaS.UniCORE.GVB makes is consistency **as close to absolute as the constraints UniSaaS.UniCORE.GVB controls allow**, and **names, bounds, and audits the residual** that lies outside that control. The architecture splits across machine-side and human-side:
 
-1. **Foundation consistency** — the [UniCORE AI](https://github.com/bryanunitek/UniCORE-AI) ernance stack and the per-level governance MD files. Same input + same governance state → same output. UniSaaS.UniCORE.GVB carries the governance state at the substrate layer so every hosted-tenant service inherits the consistency posture rather than re-implementing it.
+**Machine-side (two layers):**
+
+1. **Foundation consistency** — the [UniCORE AI](https://github.com/bryanunitek/UniCORE-AI) 12-Level governance stack and the per-level governance MD files. Same input + same governance state → same output. UniSaaS.UniCORE.GVB carries the governance state at the substrate layer so every hosted-tenant service inherits the consistency posture rather than re-implementing it.
 2. **Vertical consistency** — the substrate is **classified** per industry (`UniSaaS.UniCORE.GVB.Law`, `UniSaaS.UniCORE.GVB.Banking`, `UniSaaS.UniCORE.GVB.Healthcare`, `UniSaaS.UniCORE.GVB.Accounting`, …). Each classification adds vertical-specific consistency primitives (jurisdiction-pinning, retention, audit, isolation, federation rules) on top of the foundation guarantee.
+
+**Human-side (two layers):**
+
+3. **Production layer — Singular Pairing Principle (1H1C)**: one human, one AI Claw, one workstream produces the certified SaaS substrate.
+4. **Operations layer — certified SaaS-substrate-runbook discipline**: a deployed SaaS substrate is run 24/7 by a structured operations cohort across multiple Nodes and multiple hosted tenants, not by a 1H1C pair. The interface between the production layer and the operations layer is the [Reasonable Governance Threshold](https://github.com/bryanunitek/UniCORE-AI/blob/main/docs/00007-Reasonable-Governance-Threshold-Specification.md).
 
 Truth without consistency is not deployable in regulated institutional settings. The Inconsistency Problem is the third pillar — sitting alongside the audience pillar (Consumer vs Institutional AI) and the truth pillar (TrueAI Foundation truth contract).
 
@@ -86,23 +93,33 @@ Same code. Different classification. Same governance shape. Vertical-specific pr
 
 The first SaaS substrate classification in production-active development is **UniSaaS.UniCORE.GVB.Law**, paired with the SaaS Vertical CORE `UniSaaS.UniCORE.Law-Claw`. Subsequent classifications follow the same pattern.
 
-## 5. The human-side answer — Singular Pairing Principle (1H1C)
+## 5. The human-side answer — Singular Pairing Principle (1H1C), production-layer-scoped + certified runbook discipline at operations
 
-Foundation consistency, vertical consistency, and tenant isolation close the **machine-side** of the Inconsistency Problem. They guarantee that the same input, with the same governance state, in the same substrate classification, for the same tenant, produces the same end-to-end outcome across vendors, sessions, nodes, and years.
+Foundation consistency, vertical consistency, and tenant isolation close the **machine-side** of the Inconsistency Problem. They guarantee that the same input, with the same governance state, in the same substrate classification, for the same tenant, produces the same end-to-end outcome across vendors, sessions, nodes, and years — to the maximum extent the architecture controls.
 
-There is a second surface the machine-side answer cannot reach: **the humans steering the AI**.
+There is a second surface the machine-side answer cannot reach: **the humans steering the AI**. In SaaS substrate-services shape this surface compounds: the producer-pairs that **build and certify** the SaaS substrate are different from the operations cohorts that **run** the SaaS substrate 24/7 across multiple Nodes for multiple hosted tenants. The human-side surface is closed in **two different places** by **two different mechanisms**:
 
-Multiple humans on one Claw produce conflicting authority signals; the AI cannot reconcile them without assuming authority it does not have. A single human across multiple parallel Claws produces context fragmentation; decisions made on one Claw are not visible on another. Committee-at-the-session-level produces no named authority; the AI is steered by the loudest voice in the room rather than by a single accountable signature. Each of these is a **human-side inconsistency** failure that arrives at the same outcome the machine-side is trying to prevent: same facts, different result.
+### Production layer (1H1C)
 
-At the SaaS substrate-services layer this surface matters specifically because the producer-pairs that build, certify, and operate the substrate are the producer-pairs that decide whether the substrate's consistency posture is intact across all hosted tenants. If those producer-pairs are themselves inconsistent in shape, the substrate inherits the inconsistency before any tenant's application sits on top of it — and the inconsistency propagates across every hosted tenant simultaneously.
+The certified SaaS substrate — its governance MD-file set, its 12-Level path, its per-industry classification, its tenant-isolation primitives, its certification artefacts — is produced by a **Singular Pairing**: one human, one AI Claw, one workstream. 1H1C closes the human-side surface **for the SaaS substrate artefacts being deployed** so the certified substrate does not inherit the inconsistency of its producers — which in a SaaS substrate would propagate across every hosted tenant simultaneously.
 
-The structural answer to the human-side surface is the **Singular Pairing Principle (1H1C)**: one human, one AI Claw, one workstream. The full doctrine — including how bonds expand with Project Level (up to 14+ paired bonds for a Level-12 Project), Patterns 1 and 2, the Generation IT pror qualification, and the recommendation-and-variants policy — lives at the canonical TrueAI document:
+The full 1H1C doctrine — including the v1.2 production-layer-vs-operations-layer split, Project-Level bond expansion, Patterns 1 and 2, the Generation IT producer qualification, and the recommendation-and-variants policy — lives at the canonical TrueAI document:
 
 [`bryanunitek/TrueAI/docs/10001-Singular-Pairing-Principle.md`](https://github.com/bryanunitek/TrueAI/blob/main/docs/10001-Singular-Pairing-Principle.md)
 
-**Recommendation and variants.** 1H1C is the deployment topology Unitek Systems Limited recommends and the only one Unitek itself deploys. Every Solution Unitek claims as TrueAI-aligned is produced under 1H1C — including the SaaS substrate-services Solutions on this codebase. Variants — multi-human-on-one-Claw, one-human-on-multiple-parallel-Claws, committee-at-the-session — are permitted under CC BY 4.0 but classified as **untested theory** until independently demonstrated to close the human-side surface as reliably as 1H1C does. The certification gate today recognises 1H1C only.
+### Operations layer (certified substrate runbook discipline)
 
-Foundation consistency, vertical consistency, multi-tenant isolation, and singular human pairing are four structurally independent guarantees in SaaS shape. Removing any one of them breaks the institutional case for the whole — at the substrate layer as much as at the application layer.
+A deployed UniSaaS.UniCORE.GVB substrate is run 24/7 across multiple Nodes and multiple hosted tenants by a structured **operations cohort**, not by a 1H1C pair — the SaaS substrate operational reality (multi-region, multi-shift, multi-tenant, per-Level Claw shift coverage, federation-event handling, per-tenant capacity escalation) EXPLICITLY requires a cohort. Substrate operations consistency is held by the **certified SaaS substrate runbook**: explicit, version-locked, hash-attested operational procedures that translate the producer-pair's certified envelope into shift-by-shift, per-tenant execution. Operators do not steer the substrate architecture; they run it under the runbook.
+
+### Interface — Reasonable Governance Threshold
+
+The interface between SaaS substrate production and SaaS substrate operations is the [Reasonable Governance Threshold](https://github.com/bryanunitek/UniCORE-AI/blob/main/docs/00007-Reasonable-Governance-Threshold-Specification.md). Inside the threshold, the substrate operations cohort handles the runtime question under the runbook (routine Node tweaks, scheduled maintenance, per-tenant capacity scaling within envelope, federation-event handling). Outside the threshold (substrate-architectural change, governance-MD update, classification reclassification, novel substrate incident class, vendor model change, regulatory inquiry, new tenant class), the question escalates back to the producer-pair.
+
+### Recommendation and variants
+
+1H1C at the production layer is the deployment topology Unitek Systems Limited recommends and the only one Unitek itself deploys. Every Solution Unitek claims as TrueAI-aligned is produced under 1H1C — including the SaaS substrate-services Solutions on this codebase. Variants — multi-human-on-one-Claw, one-human-on-multiple-parallel-Claws, committee-at-the-session — are permitted under CC BY 4.0 but classified as **untested theory** until independently demonstrated to close the human-side surface as reliably as 1H1C does. The certification gate today recognises 1H1C only.
+
+Foundation consistency, vertical consistency, multi-tenant isolation, singular human pairing at the production layer, and certified runbook discipline at the SaaS substrate operations layer are **five** structurally independent guarantees in SaaS substrate-services shape. Removing any one of them breaks the institutional case for the whole — at the substrate layer as much as at the application layer.
 
 ## 6. The combined guarantee — SaaS substrate-services edition, honest framing
 
@@ -113,9 +130,9 @@ What UniSaaS.UniCORE.GVB makes is the **structural maximum** consistency achieva
 - **Where UniSaaS.UniCORE.GVB controls the surface, the surface is deterministic.** Governance MD-files are version-locked and hash-attested; the 12-Level path is structurally enforced; substrate-side data outcomes are uniform across nodes; Vertical-CORE consistency primitives are classified per industry; tenant boundaries hold by construction.
 - **Where the external AI model controls the surface, the surface is non-deterministic by physics.** The residual inconsistency from the external model is real, irreducible at the boundary, and **named-bounded-auditable**: the substrate-side evidence chain records what governance state applied, what input was given, what decision the AI returned, and which version of the external AI was in use, scoped per tenant.
 
-> **Same user input + same governance MD-file set + same substrate classification + same Vertical-CORE consistency rules + same tenant boundary + 1-Human-1-Claw producer pairing → the closest end-to-end consistency achievable given the external-AI dependency, with the residual inconsistency named, bounded, and auditable.**
+> **Same user input + same governance MD-file set + same substrate classification + same Vertical-CORE consistency rules + same tenant boundary + 1-Human-1-Claw producer pairing at the production layer + certified SaaS-substrate-runbook discipline at the operations layer → the closest end-to-end consistency achievable given the external-AI dependency, with the residual inconsistency named, bounded, and auditable.**
 >
-> Across vendors. Across sessions. Across nodes. Across hosted tenants. Across years. Across producer-pairs that satisfy 1H1C. At both the application layer and the substrate data layer.
+> Across vendors. Across sessions. Across nodes. Across hosted tenants. Across years. Across producer-pairs that satisfy 1H1C at the production layer. Across operations cohorts that run the certified SaaS substrate runbook. At both the application layer and the substrate data layer.
 >
 > Where the external AI introduces residual drift, the per-tenant substrate-side evidence chain captures it so the residual surface is auditable end-to-end.
 
