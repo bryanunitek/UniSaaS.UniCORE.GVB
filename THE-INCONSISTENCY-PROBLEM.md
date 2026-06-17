@@ -103,7 +103,7 @@ There is a second surface the machine-side answer cannot reach: **the humans ste
 
 The certified SaaS substrate — its governance MD-file set, its 12-Level path, its per-industry classification, its tenant-isolation primitives, its certification artefacts — is produced by a **Singular Pairing**: one human, one AI Claw, one workstream. 1H1C closes the human-side surface **for the SaaS substrate artefacts being deployed** so the certified substrate does not inherit the inconsistency of its producers — which in a SaaS substrate would propagate across every hosted tenant simultaneously.
 
-The full 1H1C doctrine — including the v1.3 production-layer-vs-operations-layer split, Project-Level bond expansion, Patterns 1 and 2, the Generation IT producer qualification, and the recommendation-and-variants policy — lives at the canonical TrueAI document:
+The full 1H1C doctrine — including the production-layer-vs-operations-layer split, Project-Level bond expansion, Patterns 1 and 2, the Generation IT producer qualification, and the recommendation-and-variants policy — lives at the canonical TrueAI document:
 
 [`bryanunitek/TrueAI/docs/10001-Singular-Pairing-Principle.md`](https://github.com/bryanunitek/TrueAI/blob/main/docs/10001-Singular-Pairing-Principle.md)
 
