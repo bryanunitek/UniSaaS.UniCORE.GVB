@@ -38,6 +38,16 @@ No AI architecture today can guarantee 100% end-to-end consistency. Probabilisti
 
 ---
 
+## Why this repository exists today
+
+*Powered by UniCORE AI built on the TrueAI foundation is a moral and ethical answer to Advanced AI for humanity.*
+
+This repository exists today as the **canonical public home** for UniSaaS.UniCORE.GVB — the place where its identity, licence, roadmap, naming rules, and industry classifications are recorded.
+
+**The source code is not yet published here.** Source code is published when UniSaaS.UniCORE.GVB is certified Powered by UniCORE AI / built on the TrueAI Foundation. See [ROADMAP.md](ROADMAP.md) for the trigger condition and what arrives at that point.
+
+---
+
 ## What this repository is
 
 `bryanunitek/UniSaaS.UniCORE.GVB` is the **canonical public home** of the SaaS-shape substrate-services layer.
