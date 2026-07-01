@@ -128,9 +128,9 @@ The substrate-services data stores are provider-agnostic at compile time, with t
 
 ---
 
-## NVarchar Data Mode — Open, Scrambled, Encrypted
+## NVarchar Data Mode — Open, Scrambled, Encrypted, Quancrypted
 
-All NVARCHAR (string) data across the UniSaaS.UniCORE.GVB substrate is governed by a three-mode architecture. Default posture: **Scrambled** — all string fields arrive Scrambled unless explicitly resolved otherwise by a policy chain (Workload → Tenant → Product → Default). Open mode is used where scrambling is operationally inappropriate (e.g. full-text search indexes). Encrypted mode is reserved (future feature; customer holds the decryption key per sovereignty principle). The enum, resolver, and policy store live at `UniCORE.GVB.Common` so that every Vertical CORE inherits the data-mode posture without re-implementing it.
+All NVARCHAR (string) data across the UniSaaS.UniCORE.GVB substrate is governed by a four-mode architecture. Default posture: **Scrambled** — all string fields arrive Scrambled unless explicitly resolved otherwise by a policy chain (Workload → Tenant → Product → Default). Open mode is used where scrambling is operationally inappropriate (e.g. full-text search indexes). Encrypted mode is reserved (future feature; customer holds the decryption key per sovereignty principle). **Quancrypted** mode is reserved (future feature): the same field-level encryption as Encrypted, but with **post-quantum** key protection (ML-KEM key encapsulation, NIST FIPS 203) so the data survives a cryptographically-relevant quantum computer — the quantum-safe end-state of the data-at-rest posture, and the data-at-rest counterpart of [`POST-QUANTUM.md`](POST-QUANTUM.md). The customer still holds the key (sovereignty principle). The enum, resolver, and policy store live at `UniCORE.GVB.Common` so that every Vertical CORE inherits the data-mode posture without re-implementing it.
 
 The deployment shape (on-prem vs SaaS) does not change the data-mode architecture. Both inherit from the same substrate.
 
