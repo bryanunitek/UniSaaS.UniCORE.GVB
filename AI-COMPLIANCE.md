@@ -95,3 +95,12 @@ The GVB infrastructure maintains its own breach notification obligations under a
 | Version | Date | Change |
 |---|---|---|
 | 1.0 | June 2026 | First publication. Describes the GVB AI compliance model, badge certification infrastructure, and relationship to the UniCORE substrate. |
+
+---
+
+## Document history
+
+- 2026-06-25 (ae7e564) — docs: add AI-COMPLIANCE.md — sister-mirror of UniCORE.GVB public (unicore_gvb_public)
+- 2026-06-25 (3272976) — docs: remove Book of Unitek Systems Limited references — sister-mirror of unicore_gvb_public
+
+*Back-filled from git log on 2026-07-10 21:34 UTC. Kind 2 versioning (dated change notes) — see HORIZON.md § Evolution and versioning. Kind 1 (formal `Version:` bumps) remains OFF until first GitHub Discussion.*

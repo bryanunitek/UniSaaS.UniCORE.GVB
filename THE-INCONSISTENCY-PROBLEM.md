@@ -179,3 +179,17 @@ UniSaaS.UniCORE.GVB is documented but pre-source-code. The first paired SaaS Ver
 Attribution required wherever the Inconsistency Problem doctrine, the 12-Level Governance Model, the TrueAI Foundation, or the UniCORE name is referenced, implemented, or extended.
 
 — Bryan Fred, Unitek Systems Limited, Bedford, United Kingdom, 2026-06-14.
+
+---
+
+## Document history
+
+- 2026-06-15 (0fb8ad2) — docs: THE-INCONSISTENCY-PROBLEM.md — SaaS substrate-services edition
+- 2026-06-15 (81603f4) — docs: THE-INCONSISTENCY-PROBLEM.md — honest guarantee framing (SaaS substrate-services edition)
+- 2026-06-15 (96b0289) — docs: THE-INCONSISTENCY-PROBLEM.md — production-layer-vs-operations-layer correction (SaaS substrate-services)
+- 2026-06-15 (5d0513e) — docs: § "Summary (TL;DR)" → "Summary" (institutional-tone correction)
+- 2026-06-15 (2ecd97d) — docs: Inconsistency (SaaS substrate) — xH1C operations + per-Level + DEV/TEST 1H1C (SPP v1.3 alignment)
+- 2026-06-15 (2c36cac) — docs: fix dead Reasonable Governance Threshold link — UniCORE-AI → UniVERSE
+- 2026-06-17 (8067c77) — Strip 'v1.3' from Singular-Pairing-Principle pointer text
+
+*Back-filled from git log on 2026-07-10 21:34 UTC. Kind 2 versioning (dated change notes) — see HORIZON.md § Evolution and versioning. Kind 1 (formal `Version:` bumps) remains OFF until first GitHub Discussion.*
