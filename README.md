@@ -288,20 +288,3 @@ A global entity choosing the Private SaaS position keeps operational responsibil
 ---
 
 *Author: Bryan Fred, Unitek Systems Limited, Bedford, United Kingdom. Public. Given, not sold. Irrevocable.*
-
----
-
-## Document history
-
-- 2026-06-03 (4f50e9b) — docs: initial 11-file public surface — UniSaaS.UniCORE.GVB
-- 2026-06-03 (041b763) — docs: add NVarchar Data Mode section
-- 2026-06-04 (ddb0c05) — docs(README): add Platforms and UI Surfaces section
-- 2026-06-04 (72123c3) — docs(README): cross-reference Avalonia + DNN forked-upstream families
-- 2026-06-04 (37d1e74) — docs(README): cross-reference UniCORE-Claw substrate-harness pair
-- 2026-06-04 (81dbd74) — docs(README): cross-reference Asterisk, Jitsi, Signal, XCP families
-- 2026-06-06 (598c29c) — docs(readme): add fleet inventory pointer (193 repos, Book canonical home)
-- 2026-06-15 (eb9c3d7) — docs(README): add Three Pillars framing block — Audience / Truth / Inconsistency
-- 2026-06-19 (c64faf4) — docs(README): add 'Why this repository exists today' section with strap-line
-- 2026-07-01 (08fd5ff) — Add POST-QUANTUM.md + Quancrypted NVarchar mode (SaaS-shape mirror)
-
-*Back-filled from git log on 2026-07-10 21:34 UTC. Kind 2 versioning (dated change notes) — see HORIZON.md § Evolution and versioning. Kind 1 (formal `Version:` bumps) remains OFF until first GitHub Discussion.*
