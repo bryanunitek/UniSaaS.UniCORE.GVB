@@ -125,7 +125,7 @@ A global entity choosing the Private SaaS position keeps operational responsibil
 
 The same horizon that applies to the wider programme applies here. SaaS-shape source publication depends on the certification arc; the certification arc takes as long as it takes to build the substrate-services to the standard the invariants require. That is decade-shaped work.
 
-One chapter of that horizon is the transition to post-quantum cryptography, sequenced against a now-public, industry-shared clock (NIST FIPS 203/204/205; begin before 2030, disallow classical public-key by 2035). See [`POST-QUANTUM.md`](POST-QUANTUM.md) for the threat, current honest status, priority order (long-lived record signatures first), roadmap, and timeline. The SaaS shape inherits the same posture as the on-prem substrate.
+One chapter of that horizon is the transition to post-quantum cryptography, sequenced against a now-public, industry-shared clock (NIST FIPS 203/204/205; begin before 2030, disallow classical public-key by 2035). See [`POST-QUANTUM.md`](https://git.unitek-systems.com/UniCORE/UniSaaS.UniCORE.GVB/src/branch/main/POST-QUANTUM.md) (mirror: [GitHub](https://github.com/bryanunitek/UniSaaS.UniCORE.GVB/blob/main/POST-QUANTUM.md)) for the threat, current honest status, priority order (long-lived record signatures first), roadmap, and timeline. The SaaS shape inherits the same posture as the on-prem substrate.
 
 See [`UniVERSE/HORIZON.md`](https://git.unitek-systems.com/UniCORE/UniVERSE/src/branch/main/HORIZON.md) (mirror: [GitHub](https://github.com/bryanunitek/UniVERSE/blob/main/HORIZON.md)).
 

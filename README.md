@@ -44,7 +44,7 @@ No AI architecture today can guarantee 100% end-to-end consistency. Probabilisti
 
 This repository exists today as the **canonical public home** for UniSaaS.UniCORE.GVB — the place where its identity, licence, roadmap, naming rules, and industry classifications are recorded.
 
-**The source code is not yet published here.** Source code is published when UniSaaS.UniCORE.GVB is certified Powered by UniCORE AI / built on the TrueAI Foundation. See [ROADMAP.md](ROADMAP.md) for the trigger condition and what arrives at that point.
+**The source code is not yet published here.** Source code is published when UniSaaS.UniCORE.GVB is certified Powered by UniCORE AI / built on the TrueAI Foundation. See [ROADMAP.md](https://git.unitek-systems.com/UniCORE/UniSaaS.UniCORE.GVB/src/branch/main/ROADMAP.md) (mirror: [GitHub](https://github.com/bryanunitek/UniSaaS.UniCORE.GVB/blob/main/ROADMAP.md)) for the trigger condition and what arrives at that point.
 
 ---
 
@@ -130,7 +130,7 @@ The substrate-services data stores are provider-agnostic at compile time, with t
 
 ## NVarchar Data Mode — Open, Scrambled, Encrypted, Quancrypted
 
-All NVARCHAR (string) data across the UniSaaS.UniCORE.GVB substrate is governed by a four-mode architecture. Default posture: **Scrambled** — all string fields arrive Scrambled unless explicitly resolved otherwise by a policy chain (Workload → Tenant → Product → Default). Open mode is used where scrambling is operationally inappropriate (e.g. full-text search indexes). Encrypted mode is reserved (future feature; customer holds the decryption key per sovereignty principle). **Quancrypted** mode is reserved (future feature): the same field-level encryption as Encrypted, but with **post-quantum** key protection (ML-KEM key encapsulation, NIST FIPS 203) so the data survives a cryptographically-relevant quantum computer — the quantum-safe end-state of the data-at-rest posture, and the data-at-rest counterpart of [`POST-QUANTUM.md`](POST-QUANTUM.md). The customer still holds the key (sovereignty principle). The enum, resolver, and policy store live at `UniCORE.GVB.Common` so that every Vertical CORE inherits the data-mode posture without re-implementing it.
+All NVARCHAR (string) data across the UniSaaS.UniCORE.GVB substrate is governed by a four-mode architecture. Default posture: **Scrambled** — all string fields arrive Scrambled unless explicitly resolved otherwise by a policy chain (Workload → Tenant → Product → Default). Open mode is used where scrambling is operationally inappropriate (e.g. full-text search indexes). Encrypted mode is reserved (future feature; customer holds the decryption key per sovereignty principle). **Quancrypted** mode is reserved (future feature): the same field-level encryption as Encrypted, but with **post-quantum** key protection (ML-KEM key encapsulation, NIST FIPS 203) so the data survives a cryptographically-relevant quantum computer — the quantum-safe end-state of the data-at-rest posture, and the data-at-rest counterpart of [`POST-QUANTUM.md`](https://git.unitek-systems.com/UniCORE/UniSaaS.UniCORE.GVB/src/branch/main/POST-QUANTUM.md) (mirror: [GitHub](https://github.com/bryanunitek/UniSaaS.UniCORE.GVB/blob/main/POST-QUANTUM.md)). The customer still holds the key (sovereignty principle). The enum, resolver, and policy store live at `UniCORE.GVB.Common` so that every Vertical CORE inherits the data-mode posture without re-implementing it.
 
 The deployment shape (on-prem vs SaaS) does not change the data-mode architecture. Both inherit from the same substrate.
 
@@ -162,7 +162,7 @@ All four surfaces share the same substrate-services layer, the same 12-Level Gov
 
 ## Status today: docs only, no source
 
-This repository carries the public canonical identity of UniSaaS.UniCORE.GVB. **Source code is not yet here.** It arrives at certification — see [`ROADMAP.md`](ROADMAP.md).
+This repository carries the public canonical identity of UniSaaS.UniCORE.GVB. **Source code is not yet here.** It arrives at certification — see [`ROADMAP.md`](https://git.unitek-systems.com/UniCORE/UniSaaS.UniCORE.GVB/src/branch/main/ROADMAP.md) (mirror: [GitHub](https://github.com/bryanunitek/UniSaaS.UniCORE.GVB/blob/main/ROADMAP.md)).
 
 The implementation work is being done in the private working repository `bryanunitek/UniSaaS.UniCORE.GVB-Claw`, paired with `bryanunitek/UniCORE.GVB-Claw` (one shared substrate codebase with SaaS-deployment-shape deltas isolated).
 
@@ -177,7 +177,7 @@ When that certification is recorded:
 - The SaaS-shape industry-agnostic substrate-services source code is published in this repository under CC BY 4.0.
 - The SaaS-shape industry-classified releases (`UniSaaS.UniCORE.GVB.Law`, `UniSaaS.UniCORE.GVB.Accounting`, `UniSaaS.UniCORE.GVB.Banking`, `UniSaaS.UniCORE.GVB.Healthcare`, `UniSaaS.UniCORE.GVB.Government`, `UniSaaS.UniCORE.GVB.Space-Industry`, etc.) are created.
 
-The badge is the gate. See [`STATEMENT-ON-CLAIMS.md`](STATEMENT-ON-CLAIMS.md) and [`ROADMAP.md`](ROADMAP.md).
+The badge is the gate. See [`STATEMENT-ON-CLAIMS.md`](https://git.unitek-systems.com/UniCORE/UniSaaS.UniCORE.GVB/src/branch/main/STATEMENT-ON-CLAIMS.md) (mirror: [GitHub](https://github.com/bryanunitek/UniSaaS.UniCORE.GVB/blob/main/STATEMENT-ON-CLAIMS.md)) and [`ROADMAP.md`](https://git.unitek-systems.com/UniCORE/UniSaaS.UniCORE.GVB/src/branch/main/ROADMAP.md) (mirror: [GitHub](https://github.com/bryanunitek/UniSaaS.UniCORE.GVB/blob/main/ROADMAP.md)).
 
 ---
 
@@ -192,7 +192,7 @@ The list mirrors the on-prem-shape sister and is **open**:
 - `UniSaaS.UniCORE.GVB.Government`
 - `UniSaaS.UniCORE.GVB.Space-Industry`
 
-**Military is intentionally absent.** The deployment shape (on-prem vs SaaS) does not change the Positioning Principle. See [`STATEMENT-ON-CLAIMS.md`](STATEMENT-ON-CLAIMS.md).
+**Military is intentionally absent.** The deployment shape (on-prem vs SaaS) does not change the Positioning Principle. See [`STATEMENT-ON-CLAIMS.md`](https://git.unitek-systems.com/UniCORE/UniSaaS.UniCORE.GVB/src/branch/main/STATEMENT-ON-CLAIMS.md) (mirror: [GitHub](https://github.com/bryanunitek/UniSaaS.UniCORE.GVB/blob/main/STATEMENT-ON-CLAIMS.md)).
 
 ---
 
@@ -266,17 +266,17 @@ A global entity choosing the Private SaaS position keeps operational responsibil
 
 ## Files
 
-- [`README.md`](README.md) — this file
-- [`LICENSE.md`](LICENSE.md) — CC BY 4.0 / gift licence
-- [`LICENSE_EXAMPLES.md`](LICENSE_EXAMPLES.md) — plain-English worked scenarios
-- [`AGENTS.md`](AGENTS.md) — repo working rules
-- [`AI-AUTHORSHIP.md`](AI-AUTHORSHIP.md) — AI-assistance disclosure
-- [`ROADMAP.md`](ROADMAP.md) — what arrives at certification, when, why
-- [`STATEMENT-ON-CLAIMS.md`](STATEMENT-ON-CLAIMS.md) — names, marks, claims rules
-- [`BRAND-AND-TRADEMARK-USE-POLICY.md`](BRAND-AND-TRADEMARK-USE-POLICY.md) — names + marks cross-reference
-- [`IRREVOCABLE-LICENCE-DECLARATION.md`](IRREVOCABLE-LICENCE-DECLARATION.md) — irrevocability cross-reference
-- [`DISCUSSIONS.md`](DISCUSSIONS.md) — Discussions tab purpose
-- [`SUCCESSION.md`](SUCCESSION.md) — stewardship cross-reference
+- [`README.md`](https://git.unitek-systems.com/UniCORE/UniSaaS.UniCORE.GVB/src/branch/main/README.md) (mirror: [GitHub](https://github.com/bryanunitek/UniSaaS.UniCORE.GVB/blob/main/README.md)) — this file
+- [`LICENSE.md`](https://git.unitek-systems.com/UniCORE/UniSaaS.UniCORE.GVB/src/branch/main/LICENSE.md) (mirror: [GitHub](https://github.com/bryanunitek/UniSaaS.UniCORE.GVB/blob/main/LICENSE.md)) — CC BY 4.0 / gift licence
+- [`LICENSE_EXAMPLES.md`](https://git.unitek-systems.com/UniCORE/UniSaaS.UniCORE.GVB/src/branch/main/LICENSE_EXAMPLES.md) (mirror: [GitHub](https://github.com/bryanunitek/UniSaaS.UniCORE.GVB/blob/main/LICENSE_EXAMPLES.md)) — plain-English worked scenarios
+- [`AGENTS.md`](https://git.unitek-systems.com/UniCORE/UniSaaS.UniCORE.GVB/src/branch/main/AGENTS.md) (mirror: [GitHub](https://github.com/bryanunitek/UniSaaS.UniCORE.GVB/blob/main/AGENTS.md)) — repo working rules
+- [`AI-AUTHORSHIP.md`](https://git.unitek-systems.com/UniCORE/UniSaaS.UniCORE.GVB/src/branch/main/AI-AUTHORSHIP.md) (mirror: [GitHub](https://github.com/bryanunitek/UniSaaS.UniCORE.GVB/blob/main/AI-AUTHORSHIP.md)) — AI-assistance disclosure
+- [`ROADMAP.md`](https://git.unitek-systems.com/UniCORE/UniSaaS.UniCORE.GVB/src/branch/main/ROADMAP.md) (mirror: [GitHub](https://github.com/bryanunitek/UniSaaS.UniCORE.GVB/blob/main/ROADMAP.md)) — what arrives at certification, when, why
+- [`STATEMENT-ON-CLAIMS.md`](https://git.unitek-systems.com/UniCORE/UniSaaS.UniCORE.GVB/src/branch/main/STATEMENT-ON-CLAIMS.md) (mirror: [GitHub](https://github.com/bryanunitek/UniSaaS.UniCORE.GVB/blob/main/STATEMENT-ON-CLAIMS.md)) — names, marks, claims rules
+- [`BRAND-AND-TRADEMARK-USE-POLICY.md`](https://git.unitek-systems.com/UniCORE/UniSaaS.UniCORE.GVB/src/branch/main/BRAND-AND-TRADEMARK-USE-POLICY.md) (mirror: [GitHub](https://github.com/bryanunitek/UniSaaS.UniCORE.GVB/blob/main/BRAND-AND-TRADEMARK-USE-POLICY.md)) — names + marks cross-reference
+- [`IRREVOCABLE-LICENCE-DECLARATION.md`](https://git.unitek-systems.com/UniCORE/UniSaaS.UniCORE.GVB/src/branch/main/IRREVOCABLE-LICENCE-DECLARATION.md) (mirror: [GitHub](https://github.com/bryanunitek/UniSaaS.UniCORE.GVB/blob/main/IRREVOCABLE-LICENCE-DECLARATION.md)) — irrevocability cross-reference
+- [`DISCUSSIONS.md`](https://git.unitek-systems.com/UniCORE/UniSaaS.UniCORE.GVB/src/branch/main/DISCUSSIONS.md) (mirror: [GitHub](https://github.com/bryanunitek/UniSaaS.UniCORE.GVB/blob/main/DISCUSSIONS.md)) — Discussions tab purpose
+- [`SUCCESSION.md`](https://git.unitek-systems.com/UniCORE/UniSaaS.UniCORE.GVB/src/branch/main/SUCCESSION.md) (mirror: [GitHub](https://github.com/bryanunitek/UniSaaS.UniCORE.GVB/blob/main/SUCCESSION.md)) — stewardship cross-reference
 
 ---
 

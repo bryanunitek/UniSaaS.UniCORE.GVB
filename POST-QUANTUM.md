@@ -2,7 +2,7 @@
 
 *Status: DRAFT v0.01 · substrate-services layer · public gift surface (CC BY 4.0)*
 
-Sister documents: [ROADMAP.md](ROADMAP.md) · [REGULATORY-ALIGNMENT.md](REGULATORY-ALIGNMENT.md) · [STATEMENT-ON-CLAIMS.md](STATEMENT-ON-CLAIMS.md)
+Sister documents: [ROADMAP.md](https://git.unitek-systems.com/UniCORE/UniSaaS.UniCORE.GVB/src/branch/main/ROADMAP.md) (mirror: [GitHub](https://github.com/bryanunitek/UniSaaS.UniCORE.GVB/blob/main/ROADMAP.md)) · [REGULATORY-ALIGNMENT.md](https://git.unitek-systems.com/UniCORE/UniSaaS.UniCORE.GVB/src/branch/main/REGULATORY-ALIGNMENT.md) (mirror: [GitHub](https://github.com/bryanunitek/UniSaaS.UniCORE.GVB/blob/main/REGULATORY-ALIGNMENT.md)) · [STATEMENT-ON-CLAIMS.md](https://git.unitek-systems.com/UniCORE/UniSaaS.UniCORE.GVB/src/branch/main/STATEMENT-ON-CLAIMS.md) (mirror: [GitHub](https://github.com/bryanunitek/UniSaaS.UniCORE.GVB/blob/main/STATEMENT-ON-CLAIMS.md))
 
 > **SaaS-shape note.** UniSaaS.UniCORE.GVB is the SaaS deployment shape of the same substrate. The deployment shape (on-prem vs SaaS) does not change the post-quantum posture, the NVarchar Data Mode model, or the migration timeline below — both inherit from the same substrate (`UniCORE.GVB.Common`). This document is the SaaS-shape counterpart of [`UniCORE.GVB/POST-QUANTUM.md`](https://git.unitek-systems.com/UniCORE/UniCORE.GVB/src/branch/main/POST-QUANTUM.md) (mirror: [GitHub](https://github.com/bryanunitek/UniCORE.GVB/blob/main/POST-QUANTUM.md)) and is kept in step with it.
 
