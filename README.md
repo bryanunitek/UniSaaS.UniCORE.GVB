@@ -3,7 +3,7 @@
 **SaaS-deployment-shape substrate-services layer of UniSaaS.UniCORE.**
 Public surface. Documentation today; source code on certification.
 
-> `UniSaaS.UniCORE.GVB` is the SaaS-deployment-shape sister of [`UniCORE.GVB`](https://github.com/bryanunitek/UniCORE.GVB). Same substrate-services scope, same Cross-Platform API, same governance, same gift, same CC BY 4.0, same irrevocability — different deployment topology.
+> `UniSaaS.UniCORE.GVB` is the SaaS-deployment-shape sister of [`UniCORE.GVB`](https://git.unitek-systems.com/UniCORE/UniCORE.GVB) (mirror: [GitHub](https://github.com/bryanunitek/UniCORE.GVB)). Same substrate-services scope, same Cross-Platform API, same governance, same gift, same CC BY 4.0, same irrevocability — different deployment topology.
 
 Author: **Bryan Fred, Unitek Systems Limited, Bedford, United Kingdom.**
 Licence: **CC BY 4.0** — given, not sold, irrevocable.
@@ -21,7 +21,7 @@ Today's frontier AIs are configured for **consumer** use: variability, creativit
 
 ### Pillar 2 — Truth: the TrueAI Foundation truth contract
 
-What an AI system is permitted to claim, and what it is required to mark as unverified. The Nine Invariants of the [TrueAI Foundation](https://github.com/bryanunitek/TrueAI) make explicit: TRUE means evidenced, FALSE means falsified, UNVERIFIED means the system declined to assert. No third state where the system fabricates confidence it does not have.
+What an AI system is permitted to claim, and what it is required to mark as unverified. The Nine Invariants of the [TrueAI Foundation](https://git.unitek-systems.com/UniCORE/TrueAI) (mirror: [GitHub](https://github.com/bryanunitek/TrueAI)) make explicit: TRUE means evidenced, FALSE means falsified, UNVERIFIED means the system declined to assert. No third state where the system fabricates confidence it does not have.
 
 ### Pillar 3 — Inconsistency: same input → same decision
 
@@ -30,7 +30,7 @@ Truth without consistency is not deployable in regulated institutional settings.
 - **Machine-side**: foundation consistency (UniCORE-AI 12-Level governance + governance MD-files) + vertical consistency (per-Vertical-CORE primitives).
 - **Human-side**: 1H1C at the production layer (Singular Pairing Principle — one human, one AI Claw, one workstream, produces certified artefacts) + xH1C at the operations layer (x humans operating the deployed Solution through one substrate Claw as consistency-holding agent, with per-Level qualification in PROD).
 
-Canonical: [THE-INCONSISTENCY-PROBLEM.md](https://github.com/bryanunitek/TrueAI/blob/main/THE-INCONSISTENCY-PROBLEM.md). The Singular Pairing Principle doctrine lives at [`bryanunitek/TrueAI/docs/10001-Singular-Pairing-Principle.md`](https://github.com/bryanunitek/TrueAI/blob/main/docs/10001-Singular-Pairing-Principle.md).
+Canonical: [THE-INCONSISTENCY-PROBLEM.md](https://git.unitek-systems.com/UniCORE/TrueAI/src/branch/main/THE-INCONSISTENCY-PROBLEM.md) (mirror: [GitHub](https://github.com/bryanunitek/TrueAI/blob/main/THE-INCONSISTENCY-PROBLEM.md)). The Singular Pairing Principle doctrine lives at [`bryanunitek/TrueAI/docs/10001-Singular-Pairing-Principle.md`](https://git.unitek-systems.com/UniCORE/TrueAI/src/branch/main/docs/10001-Singular-Pairing-Principle.md) (mirror: [GitHub](https://github.com/bryanunitek/TrueAI/blob/main/docs/10001-Singular-Pairing-Principle.md)).
 
 ### Honest framing
 
@@ -118,7 +118,7 @@ The gift surface is uniform across all three positions.
 
 Inherited from the on-prem-shape sister: UniSaaS.UniCORE.GVB ships as one codebase that runs on either a Linux substrate or a Windows substrate. The two branches are co-equal at the control-surface layer; they differ only at the third-party-integration layer.
 
-For the canonical statement of the parity shape, see [`UniCORE.GVB/README.md`](https://github.com/bryanunitek/UniCORE.GVB/blob/main/README.md) — the SaaS-shape inherits the parity unchanged.
+For the canonical statement of the parity shape, see [`UniCORE.GVB/README.md`](https://git.unitek-systems.com/UniCORE/UniCORE.GVB/src/branch/main/README.md) (mirror: [GitHub](https://github.com/bryanunitek/UniCORE.GVB/blob/main/README.md)) — the SaaS-shape inherits the parity unchanged.
 
 ---
 
@@ -215,16 +215,16 @@ A global entity choosing the Private SaaS position keeps operational responsibil
 ## Related repositories
 
 **Foundation triad (gift, public, CC BY 4.0):**
-- [`UniVERSE`](https://github.com/bryanunitek/UniVERSE) — programme
-- [`TrueAI`](https://github.com/bryanunitek/TrueAI) — Foundation (Nine Invariants)
-- [`UniCORE-AI`](https://github.com/bryanunitek/UniCORE-AI) — reference architecture (12 Levels)
+- [`UniVERSE`](https://git.unitek-systems.com/UniCORE/UniVERSE) (mirror: [GitHub](https://github.com/bryanunitek/UniVERSE)) — programme
+- [`TrueAI`](https://git.unitek-systems.com/UniCORE/TrueAI) (mirror: [GitHub](https://github.com/bryanunitek/TrueAI)) — Foundation (Nine Invariants)
+- [`UniCORE-AI`](https://git.unitek-systems.com/UniCORE/UniCORE-AI) (mirror: [GitHub](https://github.com/bryanunitek/UniCORE-AI)) — reference architecture (12 Levels)
 
 **Implementation reference (deployment-shape pair):**
-- [`UniCORE`](https://github.com/bryanunitek/UniCORE) — on-prem-shape
-- [`UniSaaS.UniCORE`](https://github.com/bryanunitek/UniSaaS.UniCORE) — SaaS-shape (parent of this repo)
+- [`UniCORE`](https://git.unitek-systems.com/UniCORE/UniCORE) (mirror: [GitHub](https://github.com/bryanunitek/UniCORE)) — on-prem-shape
+- [`UniSaaS.UniCORE`](https://git.unitek-systems.com/UniCORE/UniSaaS.UniCORE) (mirror: [GitHub](https://github.com/bryanunitek/UniSaaS.UniCORE)) — SaaS-shape (parent of this repo)
 
 **Substrate-services layer (deployment-shape pair):**
-- [`UniCORE.GVB`](https://github.com/bryanunitek/UniCORE.GVB) — on-prem-shape (sister of this repo)
+- [`UniCORE.GVB`](https://git.unitek-systems.com/UniCORE/UniCORE.GVB) (mirror: [GitHub](https://github.com/bryanunitek/UniCORE.GVB)) — on-prem-shape (sister of this repo)
 - `UniSaaS.UniCORE.GVB` — SaaS-shape (this repo)
 
 
@@ -234,28 +234,28 @@ A global entity choosing the Private SaaS position keeps operational responsibil
 - `bryanunitek/UniSaaS.UniCORE-Claw` — substrate-harness working repository, SaaS-shape.
 
 **Forked-upstream building-block families (scaffold-anchor as of 2026-06-04 — full scaffolding and upstream fork pending dedicated kickoff arcs):**
-- [`UniCORE.Avalonia`](https://github.com/bryanunitek/UniCORE.Avalonia) — Cross-platform .NET UI substrate. Fork of MIT Avalonia + UniCORE CC BY 4.0 additions (Pro-equivalent controls + Avalonia XPF).
-- [`UniSaaS.UniCORE.Avalonia`](https://github.com/bryanunitek/UniSaaS.UniCORE.Avalonia) — SaaS-deployment-shape sister of UniCORE.Avalonia.
+- [`UniCORE.Avalonia`](https://git.unitek-systems.com/UniCORE/UniCORE.Avalonia) (mirror: [GitHub](https://github.com/bryanunitek/UniCORE.Avalonia)) — Cross-platform .NET UI substrate. Fork of MIT Avalonia + UniCORE CC BY 4.0 additions (Pro-equivalent controls + Avalonia XPF).
+- [`UniSaaS.UniCORE.Avalonia`](https://git.unitek-systems.com/UniCORE/UniSaaS.UniCORE.Avalonia) (mirror: [GitHub](https://github.com/bryanunitek/UniSaaS.UniCORE.Avalonia)) — SaaS-deployment-shape sister of UniCORE.Avalonia.
 - `bryanunitek/UniCORE.Avalonia-Claw` (private) — on-prem-shape working repository for UniCORE.Avalonia.
 - `bryanunitek/UniSaaS.UniCORE.Avalonia-Claw` (private) — SaaS-shape working repository.
-- [`UniCORE.DNN`](https://github.com/bryanunitek/UniCORE.DNN) — Web CMS / portal building block. Fork of MIT Dnn.Platform + UniCORE CC BY 4.0 modules.
-- [`UniSaaS.UniCORE.DNN`](https://github.com/bryanunitek/UniSaaS.UniCORE.DNN) — SaaS-deployment-shape sister of UniCORE.DNN.
+- [`UniCORE.DNN`](https://git.unitek-systems.com/UniCORE/UniCORE.DNN) (mirror: [GitHub](https://github.com/bryanunitek/UniCORE.DNN)) — Web CMS / portal building block. Fork of MIT Dnn.Platform + UniCORE CC BY 4.0 modules.
+- [`UniSaaS.UniCORE.DNN`](https://git.unitek-systems.com/UniCORE/UniSaaS.UniCORE.DNN) (mirror: [GitHub](https://github.com/bryanunitek/UniSaaS.UniCORE.DNN)) — SaaS-deployment-shape sister of UniCORE.DNN.
 - `bryanunitek/UniCORE.DNN-Claw` (private) — on-prem-shape working repository for UniCORE.DNN.
 - `bryanunitek/UniSaaS.UniCORE.DNN-Claw` (private) — SaaS-shape working repository.
-- [`UniCORE.Asterisk`](https://github.com/bryanunitek/UniCORE.Asterisk) — VoIP/PBX telephony engine. Fork of GPL-2.0 Asterisk + UniCORE additions. Full upstream history (34,425 commits).
-- [`UniSaaS.UniCORE.Asterisk`](https://github.com/bryanunitek/UniSaaS.UniCORE.Asterisk) — SaaS-deployment-shape sister of UniCORE.Asterisk.
+- [`UniCORE.Asterisk`](https://git.unitek-systems.com/UniCORE/UniCORE.Asterisk) (mirror: [GitHub](https://github.com/bryanunitek/UniCORE.Asterisk)) — VoIP/PBX telephony engine. Fork of GPL-2.0 Asterisk + UniCORE additions. Full upstream history (34,425 commits).
+- [`UniSaaS.UniCORE.Asterisk`](https://git.unitek-systems.com/UniCORE/UniSaaS.UniCORE.Asterisk) (mirror: [GitHub](https://github.com/bryanunitek/UniSaaS.UniCORE.Asterisk)) — SaaS-deployment-shape sister of UniCORE.Asterisk.
 - `bryanunitek/UniCORE.Asterisk-Claw` (private) — on-prem-shape working repository for UniCORE.Asterisk.
 - `bryanunitek/UniSaaS.UniCORE.Asterisk-Claw` (private) — SaaS-shape working repository.
-- [`UniCORE.Jitsi`](https://github.com/bryanunitek/UniCORE.Jitsi) — Video conferencing (Meet + Videobridge). Fork of Apache-2.0 Jitsi + UniCORE additions. Multi-upstream (13,956 commits).
-- [`UniSaaS.UniCORE.Jitsi`](https://github.com/bryanunitek/UniSaaS.UniCORE.Jitsi) — SaaS-deployment-shape sister of UniCORE.Jitsi.
+- [`UniCORE.Jitsi`](https://git.unitek-systems.com/UniCORE/UniCORE.Jitsi) (mirror: [GitHub](https://github.com/bryanunitek/UniCORE.Jitsi)) — Video conferencing (Meet + Videobridge). Fork of Apache-2.0 Jitsi + UniCORE additions. Multi-upstream (13,956 commits).
+- [`UniSaaS.UniCORE.Jitsi`](https://git.unitek-systems.com/UniCORE/UniSaaS.UniCORE.Jitsi) (mirror: [GitHub](https://github.com/bryanunitek/UniSaaS.UniCORE.Jitsi)) — SaaS-deployment-shape sister of UniCORE.Jitsi.
 - `bryanunitek/UniCORE.Jitsi-Claw` (private) — on-prem-shape working repository for UniCORE.Jitsi.
 - `bryanunitek/UniSaaS.UniCORE.Jitsi-Claw` (private) — SaaS-shape working repository.
-- [`UniCORE.Signal`](https://github.com/bryanunitek/UniCORE.Signal) — Secure messaging platform. Fork of AGPL-3.0 Signal Server + UniCORE additions. Full upstream history (5,010 commits).
-- [`UniSaaS.UniCORE.Signal`](https://github.com/bryanunitek/UniSaaS.UniCORE.Signal) — SaaS-deployment-shape sister of UniCORE.Signal.
+- [`UniCORE.Signal`](https://git.unitek-systems.com/UniCORE/UniCORE.Signal) (mirror: [GitHub](https://github.com/bryanunitek/UniCORE.Signal)) — Secure messaging platform. Fork of AGPL-3.0 Signal Server + UniCORE additions. Full upstream history (5,010 commits).
+- [`UniSaaS.UniCORE.Signal`](https://git.unitek-systems.com/UniCORE/UniSaaS.UniCORE.Signal) (mirror: [GitHub](https://github.com/bryanunitek/UniSaaS.UniCORE.Signal)) — SaaS-deployment-shape sister of UniCORE.Signal.
 - `bryanunitek/UniCORE.Signal-Claw` (private) — on-prem-shape working repository for UniCORE.Signal.
 - `bryanunitek/UniSaaS.UniCORE.Signal-Claw` (private) — SaaS-shape working repository.
-- [`UniCORE.XCP`](https://github.com/bryanunitek/UniCORE.XCP) — Virtualisation platform (XCP-ng hypervisor + Xen Orchestra management). Fork of GPL-2.0/AGPL-3.0 + UniCORE additions. Multi-upstream (493 commits).
-- [`UniSaaS.UniCORE.XCP`](https://github.com/bryanunitek/UniSaaS.UniCORE.XCP) — SaaS-deployment-shape sister of UniCORE.XCP.
+- [`UniCORE.XCP`](https://git.unitek-systems.com/UniCORE/UniCORE.XCP) (mirror: [GitHub](https://github.com/bryanunitek/UniCORE.XCP)) — Virtualisation platform (XCP-ng hypervisor + Xen Orchestra management). Fork of GPL-2.0/AGPL-3.0 + UniCORE additions. Multi-upstream (493 commits).
+- [`UniSaaS.UniCORE.XCP`](https://git.unitek-systems.com/UniCORE/UniSaaS.UniCORE.XCP) (mirror: [GitHub](https://github.com/bryanunitek/UniSaaS.UniCORE.XCP)) — SaaS-deployment-shape sister of UniCORE.XCP.
 - `bryanunitek/UniCORE.XCP-Claw` (private) — on-prem-shape working repository for UniCORE.XCP.
 - `bryanunitek/UniSaaS.UniCORE.XCP-Claw` (private) — SaaS-shape working repository.
 

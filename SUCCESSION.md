@@ -6,15 +6,15 @@ The UniSaaS.UniCORE.GVB programme follows the same succession plan as the founda
 
 ## Canonical succession plan
 
-- [`UniVERSE/SUCCESSION.md`](https://github.com/bryanunitek/UniVERSE/blob/main/SUCCESSION.md) — the canonical home of the plan.
-- [`TrueAI/SUCCESSION.md`](https://github.com/bryanunitek/TrueAI/blob/main/SUCCESSION.md)
-- [`UniCORE-AI/SUCCESSION.md`](https://github.com/bryanunitek/UniCORE-AI/blob/main/SUCCESSION.md)
+- [`UniVERSE/SUCCESSION.md`](https://git.unitek-systems.com/UniCORE/UniVERSE/src/branch/main/SUCCESSION.md) (mirror: [GitHub](https://github.com/bryanunitek/UniVERSE/blob/main/SUCCESSION.md)) — the canonical home of the plan.
+- [`TrueAI/SUCCESSION.md`](https://git.unitek-systems.com/UniCORE/TrueAI/src/branch/main/SUCCESSION.md) (mirror: [GitHub](https://github.com/bryanunitek/TrueAI/blob/main/SUCCESSION.md))
+- [`UniCORE-AI/SUCCESSION.md`](https://git.unitek-systems.com/UniCORE/UniCORE-AI/src/branch/main/SUCCESSION.md) (mirror: [GitHub](https://github.com/bryanunitek/UniCORE-AI/blob/main/SUCCESSION.md))
 
 The three are byte-identical for the structural plan.
 
 ## Scope extension to UniSaaS.UniCORE.GVB
 
-The UniSaaS.UniCORE.GVB name surface and the open list of `UniSaaS.UniCORE.GVB.<Industry>` substrate-services-layer classifications inherit the succession arrangement set out in the canonical document. The on-prem-shape sister extension is at [`UniCORE.GVB/SUCCESSION.md`](https://github.com/bryanunitek/UniCORE.GVB/blob/main/SUCCESSION.md).
+The UniSaaS.UniCORE.GVB name surface and the open list of `UniSaaS.UniCORE.GVB.<Industry>` substrate-services-layer classifications inherit the succession arrangement set out in the canonical document. The on-prem-shape sister extension is at [`UniCORE.GVB/SUCCESSION.md`](https://git.unitek-systems.com/UniCORE/UniCORE.GVB/src/branch/main/SUCCESSION.md) (mirror: [GitHub](https://github.com/bryanunitek/UniCORE.GVB/blob/main/SUCCESSION.md)).
 
 Two structural points carry through to this repository:
 

@@ -37,7 +37,7 @@ The certification gate is not a marketing milestone. It is a quality threshold. 
 
 ## SaaS-shape industry classifications — open list
 
-The industry list is **open** and tracks the on-prem-shape sister list at [`UniCORE.GVB/ROADMAP.md`](https://github.com/bryanunitek/UniCORE.GVB/blob/main/ROADMAP.md).
+The industry list is **open** and tracks the on-prem-shape sister list at [`UniCORE.GVB/ROADMAP.md`](https://git.unitek-systems.com/UniCORE/UniCORE.GVB/src/branch/main/ROADMAP.md) (mirror: [GitHub](https://github.com/bryanunitek/UniCORE.GVB/blob/main/ROADMAP.md)).
 
 | Classification | Industry served |
 |---|---|
@@ -127,7 +127,7 @@ The same horizon that applies to the wider programme applies here. SaaS-shape so
 
 One chapter of that horizon is the transition to post-quantum cryptography, sequenced against a now-public, industry-shared clock (NIST FIPS 203/204/205; begin before 2030, disallow classical public-key by 2035). See [`POST-QUANTUM.md`](POST-QUANTUM.md) for the threat, current honest status, priority order (long-lived record signatures first), roadmap, and timeline. The SaaS shape inherits the same posture as the on-prem substrate.
 
-See [`UniVERSE/HORIZON.md`](https://github.com/bryanunitek/UniVERSE/blob/main/HORIZON.md).
+See [`UniVERSE/HORIZON.md`](https://git.unitek-systems.com/UniCORE/UniVERSE/src/branch/main/HORIZON.md) (mirror: [GitHub](https://github.com/bryanunitek/UniVERSE/blob/main/HORIZON.md)).
 
 ---
 
@@ -135,7 +135,7 @@ See [`UniVERSE/HORIZON.md`](https://github.com/bryanunitek/UniVERSE/blob/main/HO
 
 - **Cite the architecture** — the position of UniSaaS.UniCORE.GVB as the SaaS-shape substrate-services layer is public and citable now.
 - **Read the canonical material** — the Foundation triad is fully published.
-- **Read the on-prem-shape sister** — [`UniCORE.GVB`](https://github.com/bryanunitek/UniCORE.GVB) records the substrate-services scope in detail; the SaaS-shape inherits that scope.
+- **Read the on-prem-shape sister** — [`UniCORE.GVB`](https://git.unitek-systems.com/UniCORE/UniCORE.GVB) (mirror: [GitHub](https://github.com/bryanunitek/UniCORE.GVB)) records the substrate-services scope in detail; the SaaS-shape inherits that scope.
 - **Discuss** — open a thread on this repository's [Discussions tab](https://github.com/bryanunitek/UniSaaS.UniCORE.GVB/discussions).
 
 ---

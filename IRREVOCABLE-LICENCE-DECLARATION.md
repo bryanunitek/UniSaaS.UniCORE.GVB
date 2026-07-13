@@ -6,7 +6,7 @@ The UniSaaS.UniCORE.GVB programme follows the same irrevocable licence terms as 
 
 ## Canonical declaration
 
-- [`UniVERSE/IRREVOCABLE-LICENCE-DECLARATION.md`](https://github.com/bryanunitek/UniVERSE/blob/main/IRREVOCABLE-LICENCE-DECLARATION.md) — the canonical home of the irrevocable licence declaration.
+- [`UniVERSE/IRREVOCABLE-LICENCE-DECLARATION.md`](https://git.unitek-systems.com/UniCORE/UniVERSE/src/branch/main/IRREVOCABLE-LICENCE-DECLARATION.md) (mirror: [GitHub](https://github.com/bryanunitek/UniVERSE/blob/main/IRREVOCABLE-LICENCE-DECLARATION.md)) — the canonical home of the irrevocable licence declaration.
 
 The declaration states: the CC BY 4.0 licence is irrevocable; the gift cannot be withdrawn, enclosed, or made proprietary; no future owner, successor, or assignee of Unitek Systems Limited or its subsidiaries may revoke, restrict, or condition the licence that has already been given.
 
@@ -18,7 +18,7 @@ The declaration applies in full to:
 - All future content published to this repository.
 - The `UniSaaS.UniCORE.GVB` name surface and the open list of `UniSaaS.UniCORE.GVB.<Industry>` substrate-services-layer classifications, to the extent that content carrying those names is published under CC BY 4.0.
 
-The on-prem-shape sister declaration is at [`UniCORE.GVB/IRREVOCABLE-LICENCE-DECLARATION.md`](https://github.com/bryanunitek/UniCORE.GVB/blob/main/IRREVOCABLE-LICENCE-DECLARATION.md). The deployment shape (on-prem vs SaaS) does not change the irrevocability — gift is gift regardless of deployment topology.
+The on-prem-shape sister declaration is at [`UniCORE.GVB/IRREVOCABLE-LICENCE-DECLARATION.md`](https://git.unitek-systems.com/UniCORE/UniCORE.GVB/src/branch/main/IRREVOCABLE-LICENCE-DECLARATION.md) (mirror: [GitHub](https://github.com/bryanunitek/UniCORE.GVB/blob/main/IRREVOCABLE-LICENCE-DECLARATION.md)). The deployment shape (on-prem vs SaaS) does not change the irrevocability — gift is gift regardless of deployment topology.
 
 ## Contact
 
