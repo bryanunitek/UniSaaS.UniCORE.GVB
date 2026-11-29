@@ -25,7 +25,7 @@ Under the following terms:
 
 The TrueAI Foundation and UniCORE AI are **given, not sold**. This license does not grant exclusive or proprietary rights. The core architecture is irrevocably public. Commercial implementation work, integration, training, support, and extensions outside the core are permitted and may be commercial.
 
-The gift may not be revoked by its giver. It can be withdrawn from a violator of the TrueAI Foundation invariants.
+The gift may not be revoked by its giver. It cannot be withdrawn from anyone, a violator included. What is withdrawn from a violator of the TrueAI Foundation invariants is certification, the right to the reserved marks, any expert certification and programme recognition.
 
 ---
 
@@ -48,13 +48,13 @@ You may not:
 - Patent, proprietarily capture, or commercially license the TrueAI Foundation invariants, the 12-Level Governance Model, the Inter-Level Messaging Protocol, the Reasonable Governance Threshold, or the Human Override Protocol as your own exclusive intellectual property
 - Misrepresent this work as your own creation
 - Use the TrueAI Foundation name or UniCORE AI branding in a way that implies official endorsement without written permission from Unitek Systems Limited
-- **Monopolise programme-derived materials.** Producing, marketing, or selling a product that incorporates the CORE — the TrueAI Foundation invariants, the UniCORE AI architecture, an L3 Scope-Domain CORE, or any other layer of the Layered CORE Model — in a form intended to capture, suppress, or exclude other practitioners' lawful use of the same CORE, or to establish a single-supplier position over a CORE-derived market, is a violation of this licence. The licence exists to keep the CORE in the gift. Monopolisation breaks the gift; the gift is therefore withdrawn from the violator. Lawful commercial activity that does not seek to capture a CORE-derived market is unaffected by this clause; commercial competition is not monopolisation, and is expressly not a licence violation.
+- **Monopolise programme-derived materials.** Producing, marketing, or selling a product that incorporates the CORE — the TrueAI Foundation invariants, the UniCORE AI architecture, an L3 Scope-Domain CORE, or any other layer of the Layered CORE Model — in a form intended to capture, suppress, or exclude other practitioners' lawful use of the same CORE, or to establish a single-supplier position over a CORE-derived market, is a violation of this licence. The licence exists to keep the CORE in the gift. Monopolisation breaks the gift; certification, the right to the reserved marks and programme recognition are therefore withdrawn from the violator. The CC BY 4.0 licence itself stays in place for everyone. Lawful commercial activity that does not seek to capture a CORE-derived market is unaffected by this clause; commercial competition is not monopolisation, and is expressly not a licence violation.
 
 ---
 
 ## The Monopoly Clause and Its Exemption
 
-Classification of conduct as monopolisation under the clause above is made at the **sole discretion of Unitek Systems Limited** (UK Companies House 04228041), acting as the programme's certifying authority and the originator of the materials covered by this licence. An [appeals process](https://git.unitek-systems.com/UniCORE/UniVERSE/src/branch/main/CERTIFIED-EXPERTS.md#43-appeals) (mirror: [GitHub](https://github.com/bryanunitek/UniVERSE/blob/main/CERTIFIED-EXPERTS.md#43-appeals)) is provided where Unitek Systems Limited proposes to withdraw the licence (or any expert certification derived from it) on this ground.
+Classification of conduct as monopolisation under the clause above is made at the **sole discretion of Unitek Systems Limited** (UK Companies House 04228041), acting as the programme's certifying authority and the originator of the materials covered by this licence. An [appeals process](https://git.unitek-systems.com/UniCORE/UniVERSE/src/branch/main/CERTIFIED-EXPERTS.md#43-appeals) (mirror: [GitHub](https://github.com/bryanunitek/UniVERSE/blob/main/CERTIFIED-EXPERTS.md#43-appeals)) is provided where Unitek Systems Limited proposes to withdraw certification, the right to the reserved marks, or any expert certification on this ground.
 
 ### Conditional exemption — activity-based, not identity-based
 

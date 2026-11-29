@@ -70,7 +70,7 @@ The CORE corpus is **published as a gift**, under the **Creative Commons Attribu
 | Redistribute it | Indicate what you changed | Add legal or technical restrictions |
 | Build a commercial product on top of it | Make the licence link visible | Strip the licence and claim authorship |
 
-The licence is **irrevocable**. Once given, the gift cannot be withdrawn.
+The licence is **irrevocable**. Once given, the gift cannot be withdrawn - not by the giver and not from a violator. What can be withdrawn from a violator is certification and the right to the reserved marks (see Scenario 5.9 and LICENSE.md).
 
 The licence is **per-repository**, not per-organisation. Anyone — including a competitor — can use it under the same terms as anyone else, including Unitek Systems Limited and Unitek Systems USA Inc.
 
