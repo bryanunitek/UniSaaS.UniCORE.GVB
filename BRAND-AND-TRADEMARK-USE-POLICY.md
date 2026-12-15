@@ -21,6 +21,7 @@ The following names and marks are claimed as trademarks of Unitek Systems Limite
 - **UniVERSE** — the wider programme name.
 - **TrueAI** — the foundation name.
 - **TrueAI Foundation** — the Foundation entity name.
+- **FalseAI** — the name for the opposite end of the TrueAI spectrum: AI whose output is not grounded in truth, including TrueAI worn as a costume (see TrueAI paper 10006, "The True-False Spectrum").
 - **UniCORE AI** — the architecture name.
 - **UniCORE Foundation** — the Foundation entity name.
 - **UniCORE** — the implementation reference layer name.
