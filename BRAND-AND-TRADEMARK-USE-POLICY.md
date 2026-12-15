@@ -35,6 +35,8 @@ The following are claimed as **certification marks** of Unitek Systems Limited (
 - **"built on TrueAI Foundation"** — the foundation-layer certification mark.
 - **"Powered by UniCORE AI, built on TrueAI Foundation"** — the combined dual certification mark, used together as the canonical attribution form.
 
+The certification marks are **binary**: a deployment either holds the mark or does not. No public colour, grade or score of a firm's truthfulness ("Truth Level") is attached to the marks. Where a level is shown, it is the deployment's **AI-Maturity Level** (what the deployment is), never a rating of how truthful the firm is. The mark may link to the firm's grounded evidence and the date it was last checked, so anyone can verify rather than trust a colour. Reason: per TrueAI paper 10006, the human decides where something sits between TrueAI and FalseAI; a public truth score would hand that judgement to a machine metric. (Decision 2026-12-15, Bryan.)
+
 Registration is in progress in the United Kingdom and the United States. The marks are claimed by use from May 2026 onwards.
 
 ## 3. Permitted use of the names
