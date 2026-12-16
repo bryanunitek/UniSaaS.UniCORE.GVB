@@ -150,13 +150,16 @@ Each Maturity Level carries a **unique emoji icon** so the level is legible at a
 | **5.09** | 9 of 12 | 🕘 |
 | **5.10** | 10 of 12 | 🕙 |
 | **5.11** | 11 of 12 — one Level short of the full ladder | 🕚 |
-| **6.0 (≡ 5.12)** | All 12 Governance Levels operating → L12 reached → Team UniCORE (the 1H1C pair) | 🛡️ |
+| **5.12** | All 12 Governance Levels operating → L12 reached at Development tier; **not yet certified, no shield** | 🕛 |
+| **6.0** | 5.12 after the vertical **Badge Certification** → Team UniCORE (the 1H1C pair), certified | 🛡️ |
 
-**The 5.0N band is self-documenting:** the clock-face hour **is** the count of Governance Levels operating — 🕖 is 7 o'clock, which is 7 of 12 Levels at 5.07. As each Level is stood up, the clock hand sweeps toward twelve; when all twelve are operating the maturity flips 5→6 and the icon becomes the blue shield 🛡️ — the moment the pair's governance ladder is complete and the human is bound at L12 (the pair itself was there all along).
+**The 5.0N band is self-documenting:** the clock-face hour **is** the count of Governance Levels operating — 🕖 is 7 o'clock, which is 7 of 12 Levels at 5.07. As each Level is stood up, the clock hand sweeps toward twelve; when all twelve are operating the clock reads twelve 🕛 (`5.12`); only when the vertical Badge Certification is passed does the maturity flip 5→6 and the icon become the blue shield 🛡️ — the moment the pair's governance ladder is complete and the human is bound at L12 (the pair itself was there all along).
 
 **Reading the icons by axis (Levels 1–4):** 💬 casual individual chat (Consumer, ungrounded) → 🏛️ institutional grounding on a raw model → 🤖 an assistant acting for a user (Consumer-grade) → 🧑‍💼 an assistant acting for an organisation (grounded, accountable). Down = more capability; right = more accountability — exactly as the grid reads.
 
 **Honesty rule for wearing an icon:** an instance may display only the icon it can **verify**, at the tier it actually meets (declared / responsive / governing — see the decimal scale above). A `5.0N` icon is a claim that N of the 12 Governance Levels are operating and chain-contiguous; `5.12` is a claim that the full ladder operates (the same state as `6.0`, not yet certified); the 🛡️ (`6.0`+) shield is a claim that the instance has **passed the vertical Badge Certification** (a KIND change, not merely a full clock). Wearing the shield without certification — or wearing an icon above the verified tier — is exactly the ungrounded over-claim this framework exists to prevent. **`unicore` is NOT `6.0`: no vertical certification has been done, so `unicore` is `5.x` IN DEVELOPMENT and does NOT wear the shield until certified.**
+
+**The icon is the Claw's identity — one icon, three places (locked 2026-12-16, Bryan).** The icon in this table is what a Claw shows wherever the human sees it: its **avatar** (top-left), its **reply avatar** (beside each message), and its **message box** ("Message <icon> <Project> Claw"). All three show the **verified** icon, and all three change together when the measured level changes. See [workspace-doctrine/v1/IDENTITY.md — "One icon, three places"](https://git.unitek-systems.com/UniCORE/TrueAI/src/branch/main/workspace-doctrine/v1/IDENTITY.md).
 
 ## The 1H1C pair is the structure — maturity is its governance depth (locked 2026-07-03, Bryan)
 
