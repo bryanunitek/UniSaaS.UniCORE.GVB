@@ -27,7 +27,8 @@ The following names and marks are claimed as trademarks of Unitek Systems Limite
 - **UniCORE** — the implementation reference layer name.
 - **UniCORE.GVB** — the substrate-services layer name ("Global Virtual Bridge").
 - **UniCORE.Desktop** — the desktop client applications layer name.
-- **UniCORE Portals** (short form **Portals**, when used as the name of this product) — the AI front door of UniCORE.Desktop: the full-screen AI Dashboard on UniCORE.UbuntuServer and UniCORE.UbuntuDesktop, with a fallback that always works without AI. The ordinary English word "portal(s)" stays generic and free for descriptive use; only its use as the name of this product, or in a way that implies a UniCORE product, is claimed. (Added 2026-12-24, Bryan.)
+- **Portals** (as the name of this product) — the FREE AI front door: a full-screen AI Dashboard on Ubuntu, Windows 11 and Windows Server 2025, with a fallback switch to the normal desktop that always works without AI. Its definition is publicly owned (CC BY 4.0), like TrueAI and UniCORE-AI. The ordinary English word "portal(s)" stays generic and free for descriptive use; only its use as the name of this product, or in a way that implies a UniCORE product, is claimed.
+- **UniCORE Portals** — the PAID version of Portals from Unitek Systems: Portals connected to UniCORE (UniCORE apps as Tiles, the 12 Levels and Tenant set-up, sign-in and MFA, central management, the firm's own Claw, support). The fallback to the normal desktop is in both versions and is never a paid feature. (Portals added 2026-12-24 18:52 UTC; split into free + paid 2026-12-24 22:53 UTC, Bryan.)
 - **Generation IT** — the producer-pool concept name.
 
 The following are claimed as **certification marks** of Unitek Systems Limited (or, on transfer, of the relevant Foundation):
